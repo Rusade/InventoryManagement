@@ -45,3 +45,20 @@ node_modules/
 # ---- StockFlow 本地文件（勿提交）----
 .trae/
 SESSION-CONTEXT.md
+
+# ---- 常规忽略（IDE / 构建 / 日志 / 密钥）----
+*.user
+*.suo
+*.userprefs
+*.log
+*.tmp
+*.cache
+*.db-shm
+*.db-wal
+.vscode/settings.json
+.env
+.env.*
+*.pfx
+*.p12
+secrets.json
+appsettings.Local.json
